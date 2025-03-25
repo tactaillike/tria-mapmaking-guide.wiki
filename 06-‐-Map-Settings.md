@@ -18,6 +18,8 @@ If the soundtrack you want to use is not provided by Roblox's standard music lib
 
 ## [Button](https://github.com/tactaillike/tria-mapmaking-guide/wiki/03-%E2%80%90-Essential-Mechanics#button-settings)
 
+## [Fluid](https://github.com/tactaillike/tria-mapmaking-guide/wiki/04-%E2%80%90-Fluids#custom-fluid-states)
+
 ## Lighting
 Lighting settings contain attributes which correspond to different Lighting properties, such as Ambient, Brightness, and the map’s Time of Day. You can also put objects such as Skyboxes, ColorCorrection, and Atmosphere under the Lighting folder, and these will be inserted into the game along with your map. You can modify lighting settings during a round using the TRIA.os Lighting feature.
 
