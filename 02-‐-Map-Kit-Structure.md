@@ -41,8 +41,7 @@ This is an alternative to 'LocalMapScript' that allows client-sided code to be r
 # Settings
 ![](https://github.com/tactaillike/tria-mapmaking-guide/blob/main/images/02_3.png)
 
-We can see that the Settings folder, which contains many different sub-folders, is also directly under the map model. We’ll go over the different settings later, but just know for now that this is where you’ll do stuff like give your map a name, a thumbnail, background music, etc.
+We can see that the Settings folder, which contains many different sub-folders, is also directly under the map model. We’ll go over the different settings later, but just know for now that this is where you’ll do stuff like give your map a name, a thumbnail, background music, etc. As mentioned earlier, many player settings can be read by map scripts using `MapLib:GetFeature("Settings")`.
 
-Now, we’ll start going over more individual map components, starting with the fundamentals:
 
 
