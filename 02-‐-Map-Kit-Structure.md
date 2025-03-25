@@ -4,6 +4,8 @@ Here’s the map kit model as it’s shown inside the Explorer window. When TRIA
 
 At the base level, the map kit structure is fairly simple, with most of the folders being self-explanatory except for the `Special` folder. The kit also contains a few different scripts by default which will run inside TRIA.os once the map is loaded, the most important one being `MapScript`.
 
+***
+
 # Detail
 The Detail folder is for, well, map detail. Basically any non-essential things like small props and stuff that have nothing to do with gameplay can go under here at the map maker's discretion. Everything inside the Detail folder will not be loaded for players in Medium detail mode or lower. Low detail mode (LDM) additionally disables materials. A player's detail mode setting can be read as shown:
 
@@ -26,6 +28,8 @@ All the interactive parts of your map get consolidated under this folder, which 
 - Fluids
 - Interactables (e.g. walljumps, air tanks, boosts)
 
+***
+
 # Scripts
 Map scripts are direct descendants of the map model. The only one required for your map to load is `MapScript`, but there are some other ones that come with the map kit. Let's go over them at a basic level. Note that you aren't restricted to using just the default scripts- you can create as many as you like, so go wild (within reason)!
 
@@ -37,6 +41,8 @@ Instead of running on Roblox servers, this client-sided script runs locally on p
 
 ### EffectScript
 This is an alternative to 'LocalMapScript' that allows client-sided code to be replicated to spectators, using RemoteEvents to communicate with the server-sided 'MapScript'. Something like the spinning laser in Dystopia can use 'EffectScript', since it’ll not only run smoothly for all players, but also appear properly for spectators.
+
+***
 
 # Settings
 ![](https://github.com/tactaillike/tria-mapmaking-guide/blob/main/images/02_3.png)
