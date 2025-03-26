@@ -33,3 +33,6 @@ The `Manage Creators` menu allows you to add any additional creators to the map,
 Note that once you've published a map, the published version (accessible when loading from the map list) will not update even when you update the map model, hence the `Publish Update` button. If a map was previously verified (indicated by the blue icon), publishing an update will cause it to go back to the **Unverified** status (orange icon).
 
 ## Map Verification
+Map Verification has many benefits.
+
+balls
